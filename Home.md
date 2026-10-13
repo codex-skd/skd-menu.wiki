@@ -51,3 +51,7 @@ See [Configuration](Configuration).
 - [Images](Images) — backgrounds, logos, overlays.
 - [Compatibility](Compatibility) — the 26.2-only loading screen, and one crash to avoid.
 - [Credits and License](Credits-and-License).
+
+---
+
+SKD Menu is by Stalking Dragons, released under All Rights Reserved. Client-side only, with no dependency on any other mod.
