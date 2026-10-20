@@ -11,7 +11,7 @@ Issues: <https://github.com/codex-skd/skd-menu/issues>
 
 | Minecraft | Loader | Version |
 | --- | --- | --- |
-| 1.21.1 | NeoForge 21.1.249+ | 1.0.0 |
+| 1.21.1 | NeoForge 21.1.259+ | 1.0.1 |
 | 26.2 | NeoForge 26.2.0.57 | 1.2.5 |
 
 Java 21 or newer. **Client-side only — nothing goes on the server.**
