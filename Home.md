@@ -13,6 +13,7 @@ Issues: <https://github.com/codex-skd/skd-menu/issues>
 | --- | --- | --- |
 | 1.21.1 | NeoForge 21.1.259+ | 1.0.1 |
 | 26.2 | NeoForge 26.2.0.57 | 1.2.5 |
+| 26.1.2 | NeoForge 26.1.2.78+ | 0.0.0-beta.1 |
 
 Java 21 or newer. **Client-side only — nothing goes on the server.**
 
@@ -33,7 +34,7 @@ Java 21 or newer. **Client-side only — nothing goes on the server.**
 - **Every vanilla button** — move it, resize it, restyle it, or remove it.
 - **New buttons** — ones you write, which run a command, open a screen, open a URL, or quit.
 - **Overlays** — free-floating images at any position.
-- **Loading screen** *(26.2 only)* — themed background, logo, banner and progress bar, plus the NeoForge early window while mods load.
+- **Loading screen** *(26.2 and 26.1.2 only)* — themed background, logo, banner and progress bar, plus the NeoForge early window while mods load.
 
 ## The thing that trips everyone
 
@@ -49,7 +50,7 @@ See [Configuration](Configuration).
 - [Configuration](Configuration) — the two config files, when changes apply, coordinates, images.
 - [Buttons](Buttons] — the 9 vanilla IDs and your own.
 - [Images](Images) — backgrounds, logos, overlays.
-- [Compatibility](Compatibility) — the 26.2-only loading screen, and one crash to avoid.
+- [Compatibility](Compatibility) — the loading screen (26.2 and 26.1.2 only), and one crash to avoid.
 - [Credits and License](Credits-and-License).
 
 ---

@@ -1,6 +1,6 @@
 # Compatibility
 
-> Applies to SKD Menu 1.0.0 for Minecraft 1.21.1, and to 1.2.5 for 26.2.
+> Applies to SKD Menu 1.0.0 for Minecraft 1.21.1, to 1.2.5 for 26.2, and to 0.0.0-beta.1 for 26.1.2 (same feature set as 26.2).
 
 ## Loaders
 
