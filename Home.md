@@ -35,6 +35,7 @@ Java 21 or newer. **Client-side only — nothing goes on the server.**
 - **New buttons** — ones you write, which run a command, open a screen, open a URL, or quit.
 - **Overlays** — free-floating images at any position.
 - **Loading screen** *(26.2 and 26.1.2 only)* — themed background, logo, banner and progress bar, plus the NeoForge early window while mods load.
+- **Sorted, collapsible key binds** *(26.1.2 only)* — on Controls > Key Binds, sections and their keys are sorted alphabetically; click a section header to fold it, or use "Collapse all / Expand all". Folded sections are remembered, and a folded section with a key conflict turns red.
 
 ## The thing that trips everyone
 
