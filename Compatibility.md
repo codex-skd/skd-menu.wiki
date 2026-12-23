@@ -6,11 +6,11 @@
 
 | Loader | Supported |
 | --- | --- |
-| NeoForge | Yes |
+| NeoForge | Yes (1.21.1, 26.1.2, 26.2) |
 | Fabric | **No** |
-| Forge | **No** |
+| Forge | 1.19.2 only (43.2.3+) |
 
-Java 21 or newer.
+Java 25 for 26.x, Java 21 for 1.21.1, Java 17 for 1.19.2.
 
 ## Client-side only
 
@@ -20,12 +20,15 @@ does nothing for them.
 
 ## Dependencies
 
-**None.** SKD Menu works on a bare NeoForge installation with nothing else installed.
+**None.** SKD Menu works on a bare NeoForge (or Forge 1.19.2) installation with nothing else installed.
 
 It is also not affected by other mods that touch the title screen, beyond the general caveat below
 about mods that replace the screen wholesale.
 
 ## Minecraft versions
+
+The **1.19.2** build (Forge, beta) is ported from the 1.21.1 line and has no custom loading screen and no
+key binds sorting.
 
 The **1.21.1** build is an API port of the stable 26.2 line (1.2.4) to the 1.21.1 client render API,
 not a backport of the 26.2 architecture.

@@ -6,9 +6,9 @@
 
 | | |
 | --- | --- |
-| Minecraft | 1.21.1 or 26.2 |
-| Loader | NeoForge |
-| Java | 21+ |
+| Minecraft | 1.19.2, 1.21.1, 26.1.2 or 26.2 |
+| Loader | NeoForge (Forge on 1.19.2) |
+| Java | 25 (26.x), 21 (1.21.1), 17 (1.19.2) |
 | **Required mods** | **none** |
 
 ## Install it
